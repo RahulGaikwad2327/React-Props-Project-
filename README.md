@@ -38,7 +38,7 @@ A modern and responsive **Job Cards UI** built using **React.js** and **CSS**
 ## ⚙️ Installation
 
 ```bash
-git clone <your-repository-link>
+git clone <https://github.com/RahulGaikwad2327/React-Props-Project->
 
 cd 04-cards-project
 
